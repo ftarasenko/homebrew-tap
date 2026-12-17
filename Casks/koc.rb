@@ -19,25 +19,25 @@ cask "koc" do
     end
   end
 
-  version "0.50.0"
+  version "0.51.0"
 
   on_macos do
     on_arm do
-      sha256 "ba20defb6a8ca599104977182ec284c38913f6dc6fdbf7f023c6137c41579211"
+      sha256 "e4c2ce45b90791dd876a6f0ff3cab73babdd9445fe2b8d5d60d9342b1c2d3ed8"
       url "https://github.com/ftarasenko/koc/releases/download/v#{version}/koc_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "281194fc1301847b6d77de02e85df05555e2346a4410f296050662a2cfac8c7a"
+      sha256 "97e30b1d04fd32ff559fef3ce2ea795a463d0625ac0102143e552a058b19f676"
       url "https://github.com/ftarasenko/koc/releases/download/v#{version}/koc_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1118c1acd1ad594c045c10767165b4c5c3847903f0324424c3de6ab7de744425"
+      sha256 "4426bf8e00eb94bc8b4ce572ef69efff66c162eb21efaeee20b996b695279a64"
       url "https://github.com/ftarasenko/koc/releases/download/v#{version}/koc_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0cc4adfed864ba54ead657990212f58d86bff1a6a28cbc6af23d978173621eeb"
+      sha256 "1b4a22dd1adf6091e22eceb64b046435adf72a8b721b51b7b1ae3a06b6ee1e34"
       url "https://github.com/ftarasenko/koc/releases/download/v#{version}/koc_#{version}_linux_amd64.tar.gz"
     end
   end
